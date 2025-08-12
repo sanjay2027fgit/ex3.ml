@@ -1,0 +1,11 @@
+﻿      Age,Gender,Bmi,Bp,Cholesterol,Condition
+58,male,27.8,135,210,at risk
+71,male,29.3,145,230,unhealthy 
+48,male,24.1,120,180,healthy
+34,female,22.7,110,170,haelthy
+62,female,28.5,140,220,at risk
+45,female,26.2,130,195,healthy 
+29,male,23.9,115,175,healthy
+53,female,25.8,128,200,at risk
+39,male,24.5,118,185,healthy
+67,female,27,138,215,at risk
